@@ -1,0 +1,585 @@
+artists,n,actual_hits,actual_rate,expected_hits,diff
+Adele,11,7,0.6364,1.33,5.67
+XXXTENTACION,15,6,0.4,0.99,5.01
+Bad Bunny,6,6,1.0,1.59,4.41
+The Neighbourhood,9,7,0.7778,2.74,4.26
+ABBA,12,4,0.3333,0.44,3.56
+Imagine Dragons,8,5,0.625,1.46,3.54
+Arctic Monkeys,19,4,0.2105,0.57,3.43
+Rammstein,16,4,0.25,0.86,3.14
+Linkin Park,27,5,0.1852,1.87,3.13
+BTS,33,14,0.4242,11.16,2.84
+Nirvana,16,4,0.25,1.26,2.74
+Bruno Mars,5,4,0.8,1.31,2.69
+Stray Kids,7,6,0.8571,3.32,2.68
+Anirudh Ravichander,7,3,0.4286,0.39,2.61
+Fall Out Boy,6,3,0.5,0.41,2.59
+Pink Floyd,18,3,0.1667,0.49,2.51
+King,6,3,0.5,0.56,2.44
+Charlie Puth,8,4,0.5,1.64,2.36
+Pearl Jam,8,3,0.375,0.65,2.35
+BLACKPINK,7,5,0.7143,2.67,2.33
+Bring Me The Horizon,15,3,0.2,0.86,2.14
+Indila,6,2,0.3333,0.2,1.8
+ENHYPEN,6,2,0.3333,0.22,1.78
+My Chemical Romance,7,2,0.2857,0.25,1.75
+Cigarettes After Sex,7,2,0.2857,0.35,1.65
+AC/DC,6,3,0.5,1.47,1.53
+YOASOBI,11,2,0.1818,0.59,1.41
+Bee Gees,8,2,0.25,0.7,1.3
+Burna Boy,12,2,0.1667,0.72,1.28
+Sidhu Moose Wala,8,2,0.25,0.74,1.26
+Tove Lo,13,2,0.1538,0.75,1.25
+The 1975,5,2,0.4,0.9,1.1
+Daddy Yankee,7,2,0.2857,0.91,1.09
+Slayer,6,1,0.1667,0.06,0.94
+Elton John,8,2,0.25,1.07,0.93
+Mrs. GREEN APPLE,5,1,0.2,0.16,0.84
+Melendi,6,1,0.1667,0.16,0.84
+The Temptations,7,1,0.1429,0.22,0.78
+Ben Howard,5,1,0.2,0.25,0.75
+Novo Amor,8,1,0.125,0.25,0.75
+Slipknot,5,1,0.2,0.25,0.75
+The Doors,9,1,0.1111,0.28,0.72
+Nickelback,5,1,0.2,0.32,0.68
+Culture Club,5,1,0.2,0.33,0.67
+SEVENTEEN,6,3,0.5,2.33,0.67
+Alice In Chains,6,1,0.1667,0.33,0.67
+The Notorious B.I.G.,5,1,0.2,0.36,0.64
+Lauv,7,2,0.2857,1.38,0.62
+The Weeknd,5,2,0.4,1.39,0.61
+Three Days Grace,7,1,0.1429,0.4,0.6
+Lynyrd Skynyrd,5,1,0.2,0.4,0.6
+Blondie,10,1,0.1,0.43,0.57
+iamjakehill,6,1,0.1667,0.44,0.56
+Sara Kays,5,1,0.2,0.47,0.53
+Dan + Shay,7,1,0.1429,0.51,0.49
+The Rolling Stones,6,1,0.1667,0.52,0.48
+Red Hot Chili Peppers,9,2,0.2222,1.57,0.43
+Nessa Barrett,7,1,0.1429,0.69,0.31
+Bryan Adams,9,1,0.1111,0.75,0.25
+GAYLE,8,1,0.125,0.77,0.23
+Zach Bryan,11,1,0.0909,0.77,0.23
+Christina Perri,5,1,0.2,0.79,0.21
+Alec Benjamin,5,1,0.2,0.85,0.15
+Jack Harlow,11,2,0.1818,1.85,0.15
+Metallica,5,1,0.2,0.87,0.13
+Weezer,15,1,0.0667,0.93,0.07
+Maisie Peters,5,1,0.2,0.95,0.05
+Glass Animals,5,1,0.2,0.98,0.02
+Sam Smith,8,2,0.25,1.98,0.02
+Claire Rosinkranz,5,1,0.2,0.98,0.02
+Selena Gomez,5,2,0.4,2.0,0.0
+Riff,7,0,0.0,0.01,-0.01
+Rojin Sharafi,5,0,0.0,0.01,-0.01
+Deuter,6,0,0.0,0.01,-0.01
+Roffe Ruff,5,0,0.0,0.01,-0.01
+Seikima-II,5,0,0.0,0.01,-0.01
+Crows in the Rain,6,0,0.0,0.01,-0.01
+Carlos Gardel,9,0,0.0,0.01,-0.01
+Bullet For My Valentine,7,0,0.0,0.01,-0.01
+Chicão dos Teclados,6,0,0.0,0.01,-0.01
+Surra,5,0,0.0,0.01,-0.01
+Havoc Mathan;Havoc Naven,5,0,0.0,0.01,-0.01
+Najand,5,0,0.0,0.01,-0.01
+Havoc Brothers,5,0,0.0,0.01,-0.01
+Henrik Janson,8,0,0.0,0.01,-0.01
+Grupo Revelação,5,0,0.0,0.01,-0.01
+Everything But The Girl,6,0,0.0,0.01,-0.01
+Paul Cardall,8,0,0.0,0.01,-0.01
+Faithless,5,0,0.0,0.01,-0.01
+Orbital,10,0,0.0,0.01,-0.01
+S3RL,6,0,0.0,0.01,-0.01
+Dempagumi.Inc,6,0,0.0,0.01,-0.01
+Djavan,6,0,0.0,0.01,-0.01
+Dusty Decks,6,0,0.0,0.01,-0.01
+Carl Smith,6,0,0.0,0.01,-0.01
+Silvanno Salles,7,0,0.0,0.01,-0.01
+Casino Versus Japan,9,0,0.0,0.01,-0.01
+Christopher Zondaflex Tyler,7,0,0.0,0.01,-0.01
+Taty Girl,5,0,0.0,0.01,-0.01
+Bonobo,6,0,0.0,0.01,-0.01
+Bogdan Raczynski,5,0,0.0,0.01,-0.01
+BAND-MAID,6,0,0.0,0.01,-0.01
+Tommy Ryman,5,0,0.0,0.01,-0.01
+Tony O'Connor,5,0,0.0,0.01,-0.01
+Aviões do Forró,6,0,0.0,0.01,-0.01
+夜光性アミューズ,5,0,0.0,0.01,-0.01
+Arca,5,0,0.0,0.01,-0.01
+The Party Cats,5,0,0.0,0.01,-0.01
+BiS,5,0,0.0,0.01,-0.01
+Behemoth,5,0,0.0,0.01,-0.01
+Yiruma,9,0,0.0,0.01,-0.01
+Wolves In The Throne Room,5,0,0.0,0.01,-0.01
+AKB48,7,0,0.0,0.01,-0.01
+Boris Brejcha,9,0,0.0,0.01,-0.01
+Arch Enemy,5,0,0.0,0.01,-0.01
+Wolfgang Amadeus Mozart;Ingrid Haebler,5,0,0.0,0.01,-0.01
+Vitor Fernandes,5,0,0.0,0.01,-0.01
+Trap Them,5,0,0.0,0.01,-0.01
+Hypocrisy,6,0,0.0,0.01,-0.01
+Hermetica,5,0,0.0,0.01,-0.01
+Karunesh,5,0,0.0,0.01,-0.01
+disrupt,8,0,0.0,0.01,-0.01
+Mc_team,5,0,0.0,0.01,-0.01
+Andrea Bocelli;Matteo Bocelli;Virginia Bocelli,5,0,0.0,0.01,-0.01
+Nightwish,6,0,0.0,0.01,-0.01
+Ochre,5,0,0.0,0.01,-0.01
+NMB48,7,0,0.0,0.01,-0.01
+George Jones;Tammy Wynette,5,0,0.0,0.01,-0.01
+George Winston,5,0,0.0,0.01,-0.01
+Giuseppe Verdi;Riccardo Muti;New Philharmonia Orchestra,5,0,0.0,0.01,-0.01
+Kester,5,0,0.0,0.01,-0.01
+Kvelertak,5,0,0.0,0.01,-0.01
+Kiawasch Sahebnassagh,5,0,0.0,0.01,-0.01
+Jeff Foxworthy,5,0,0.0,0.01,-0.01
+Ichika Nito,6,0,0.0,0.01,-0.01
+Los Antiguos,6,0,0.0,0.01,-0.01
+Lucas Cervetti,5,0,0.0,0.01,-0.01
+PASSEPIED,6,0,0.0,0.01,-0.01
+Fejo,6,0,0.0,0.01,-0.01
+Pig Destroyer,5,0,0.0,0.01,-0.01
+Faithless;Rollo Armstrong;Sister Bliss,5,0,0.0,0.01,-0.01
+G.E.M.,6,0,0.0,0.01,-0.01
+Plaid,8,0,0.0,0.01,-0.01
+RDN;Suel;Ferrugem,5,0,0.0,0.01,-0.01
+Poop Emoji,6,0,0.0,0.01,-0.01
+Perfume,5,0,0.0,0.01,-0.01
+Pj Panda,5,0,0.0,0.01,-0.01
+Ernest Tubb,6,0,0.0,0.01,-0.01
+Ed Solo;Deekline,6,0,0.0,0.01,-0.01
+Rain Sounds,6,0,0.0,0.01,-0.01
+"Nikolai Erdenko;Ансамбль ""Джанг""",5,0,0.0,0.01,-0.01
+Trampled by Turtles,7,0,0.0,0.02,-0.02
+Within Temptation,6,0,0.0,0.02,-0.02
+2 Brothers On The 4th Floor,7,0,0.0,0.02,-0.02
+Beat Oven,9,0,0.0,0.02,-0.02
+Winds of Plague,5,0,0.0,0.02,-0.02
+Dither,6,0,0.0,0.02,-0.02
+Desmond Dennis,8,0,0.0,0.02,-0.02
+Drexciya,7,0,0.0,0.02,-0.02
+Cuco Sánchez,6,0,0.0,0.02,-0.02
+Samael,6,0,0.0,0.02,-0.02
+Roupa Nova,9,0,0.0,0.02,-0.02
+Spuntic,8,0,0.0,0.02,-0.02
+Stam1na,11,0,0.0,0.02,-0.02
+Celtic Thunder,5,0,0.0,0.02,-0.02
+Celtic Woman,5,0,0.0,0.02,-0.02
+Surgeon,12,0,0.0,0.02,-0.02
+Terrence Parker,9,0,0.0,0.02,-0.02
+The Avett Brothers,6,0,0.0,0.02,-0.02
+Solomun,6,0,0.0,0.02,-0.02
+The Jamborees,6,0,0.0,0.02,-0.02
+Carajo,10,0,0.0,0.02,-0.02
+Carcass,5,0,0.0,0.02,-0.02
+The Acacia Strain,5,0,0.0,0.02,-0.02
+Theo Parrish,8,0,0.0,0.02,-0.02
+The Wood Brothers,5,0,0.0,0.02,-0.02
+Timothy Infinite,7,0,0.0,0.02,-0.02
+The Steeldrivers,7,0,0.0,0.02,-0.02
+Billboard Baby Lullabies,5,0,0.0,0.02,-0.02
+Blake Rules;Netherfriends,9,0,0.0,0.02,-0.02
+Belo,7,0,0.0,0.02,-0.02
+The Prodigy,12,0,0.0,0.02,-0.02
+Ricardo Iorio,6,0,0.0,0.02,-0.02
+Rival Consoles,6,0,0.0,0.02,-0.02
+Robert Schumann;Pavel Nersessian,6,0,0.0,0.02,-0.02
+Roberto Carlos,5,0,0.0,0.02,-0.02
+Roberto Goyeneche,6,0,0.0,0.02,-0.02
+Ron Trent,5,0,0.0,0.02,-0.02
+Hans Zimmer;Adam Lukas;James Everingham,5,0,0.0,0.02,-0.02
+Gusttavo Lima,5,0,0.0,0.02,-0.02
+Mumuzinho,8,0,0.0,0.02,-0.02
+Greensky Bluegrass,8,0,0.0,0.02,-0.02
+Glenn Underground,9,0,0.0,0.02,-0.02
+Racionais MC's,5,0,0.0,0.02,-0.02
+Farzad Golpayegani,7,0,0.0,0.02,-0.02
+Patton Oswalt,6,0,0.0,0.02,-0.02
+Os Barões Da Pisadinha,11,0,0.0,0.02,-0.02
+Opeth,6,0,0.0,0.02,-0.02
+Play School,6,0,0.0,0.02,-0.02
+Péricles,5,0,0.0,0.02,-0.02
+Ralphi Rosario,5,0,0.0,0.02,-0.02
+Exaltasamba,7,0,0.0,0.02,-0.02
+Have Fun Teaching,5,0,0.0,0.02,-0.02
+Murilo Huff,7,0,0.0,0.02,-0.02
+NG Rezonance,7,0,0.0,0.02,-0.02
+Nickel Creek,6,0,0.0,0.02,-0.02
+Nikolay Kopylov,8,0,0.0,0.02,-0.02
+Octave One,8,0,0.0,0.02,-0.02
+Luke Vibert,5,0,0.0,0.02,-0.02
+Hooverphonic,5,0,0.0,0.02,-0.02
+Milking the Goatmachine,5,0,0.0,0.02,-0.02
+Malon,8,0,0.0,0.02,-0.02
+Mark Dekoda,5,0,0.0,0.02,-0.02
+Morcheeba,7,0,0.0,0.02,-0.02
+Kyson,5,0,0.0,0.02,-0.02
+Larry Heard,5,0,0.0,0.02,-0.02
+Lefty Frizzell,8,0,0.0,0.02,-0.02
+Legião Urbana,6,0,0.0,0.02,-0.02
+Linn da Quebrada,6,0,0.0,0.02,-0.02
+Leon Lai,5,0,0.0,0.02,-0.02
+Igor Talkov,5,0,0.0,0.02,-0.02
+Little Symphony,10,0,0.0,0.02,-0.02
+Jack Hartmann,8,0,0.0,0.02,-0.02
+Ivan Rebroff,7,0,0.0,0.02,-0.02
+Momoiro Clover Z,11,0,0.0,0.02,-0.02
+Kvatro,5,0,0.0,0.02,-0.02
+Josh Groban,5,0,0.0,0.02,-0.02
+João Gilberto,7,0,0.0,0.02,-0.02
+Korsakoff,6,0,0.0,0.02,-0.02
+Kyle Kinane,7,0,0.0,0.02,-0.02
+Kenny Larkin,6,0,0.0,0.02,-0.02
+Japãozin,5,0,0.0,0.02,-0.02
+Jobii,6,0,0.0,0.02,-0.02
+Jim Brickman,12,0,0.0,0.02,-0.02
+Joe Satriani,5,0,0.0,0.02,-0.02
+wavcrush,6,0,0.0,0.02,-0.02
+Julio Sosa,8,0,0.0,0.02,-0.02
+Сергей Зыков,7,0,0.0,0.02,-0.02
+arai tasuku,9,0,0.0,0.02,-0.02
+vibe academy,5,0,0.0,0.02,-0.02
+Ícaro e Gilmar,5,0,0.0,0.02,-0.02
+Zé Ramalho,5,0,0.0,0.02,-0.02
+Anaal Nathrakh,5,0,0.0,0.02,-0.02
+Zhanna Bichevskaya,5,0,0.0,0.02,-0.02
+Alison Krauss & Union Station,5,0,0.0,0.02,-0.02
+Alphaxone,15,0,0.0,0.02,-0.02
+Adriana Varela,12,0,0.0,0.03,-0.03
+Andy Lau,6,0,0.0,0.03,-0.03
+Vadim Kozin,10,0,0.0,0.03,-0.03
+Jesus Culture;Kim Walker-Smith,6,0,0.0,0.03,-0.03
+Jesse Rice,5,0,0.0,0.03,-0.03
+Karen Mok,6,0,0.0,0.03,-0.03
+Tim Maia,8,0,0.0,0.03,-0.03
+Thiaguinho,9,0,0.0,0.03,-0.03
+The Wiggles,8,0,0.0,0.03,-0.03
+The Prophet,16,0,0.0,0.03,-0.03
+The Kiboomers,7,0,0.0,0.03,-0.03
+Cameron's Bedtime Classics,7,0,0.0,0.03,-0.03
+Burgerkill,8,0,0.0,0.03,-0.03
+Bruno & Marrone,11,0,0.0,0.03,-0.03
+Tan Taşçı,6,0,0.0,0.03,-0.03
+Sweet Little Band,6,0,0.0,0.03,-0.03
+Sorriso Maroto,13,0,0.0,0.03,-0.03
+Shiritsu Ebisu Chugaku,14,0,0.0,0.03,-0.03
+Keyakizaka46,11,0,0.0,0.03,-0.03
+Cooltime Kids,11,0,0.0,0.03,-0.03
+"Sarah, the Illstrumentalist",14,0,0.0,0.03,-0.03
+Sajanka,6,0,0.0,0.03,-0.03
+Roots Manuva,5,0,0.0,0.03,-0.03
+Dora The Explorer,16,0,0.0,0.03,-0.03
+Robert Hood,18,0,0.0,0.03,-0.03
+Rata Blanca,14,0,0.0,0.03,-0.03
+Fabrizio Paterlini,5,0,0.0,0.03,-0.03
+Pete Bernhard,5,0,0.0,0.03,-0.03
+Flower,11,0,0.0,0.03,-0.03
+Ferrugem,11,0,0.0,0.03,-0.03
+Fast Eddie,5,0,0.0,0.03,-0.03
+Omar S,16,0,0.0,0.03,-0.03
+Oleg Pogudin,11,0,0.0,0.03,-0.03
+New Model Army,12,0,0.0,0.03,-0.03
+Nature Sounds,7,0,0.0,0.03,-0.03
+Müzeyyen Senar,5,0,0.0,0.03,-0.03
+Henrique & Juliano,14,0,0.0,0.03,-0.03
+Hank Williams;Drifting Cowboys,19,0,0.0,0.03,-0.03
+Il Volo,9,0,0.0,0.03,-0.03
+Horcas,9,0,0.0,0.03,-0.03
+Hildur Guðnadóttir,5,0,0.0,0.03,-0.03
+Henry Jackman,5,0,0.0,0.03,-0.03
+Matt Large,12,0,0.0,0.03,-0.03
+Matheus & Kauan,12,0,0.0,0.03,-0.03
+Los Tecolines,7,0,0.0,0.03,-0.03
+Los Apus,5,0,0.0,0.03,-0.03
+Yonder Mountain String Band,11,0,0.0,0.03,-0.03
+Yanni,11,0,0.0,0.03,-0.03
+Wolfgang Amadeus Mozart;Wiener Mozart Ensemble;Willi Boskovsky,6,0,0.0,0.03,-0.03
+Wolfgang Amadeus Mozart;Danielle Laval,15,0,0.0,0.03,-0.03
+William Luna,6,0,0.0,0.03,-0.03
+Art Popular,7,0,0.0,0.03,-0.03
+Zezo,6,0,0.0,0.03,-0.03
+Zeca Pagodinho,7,0,0.0,0.03,-0.03
+Almafuerte,16,0,0.0,0.03,-0.03
+Alexis Ffrench,5,0,0.0,0.03,-0.03
+Alan Menken;Disney,7,0,0.0,0.03,-0.03
+Alan Menken,5,0,0.0,0.03,-0.03
+Andrea Bocelli,6,0,0.0,0.04,-0.04
+Kathleen Madigan,15,0,0.0,0.04,-0.04
+Justnormal,8,0,0.0,0.04,-0.04
+BaianaSystem,5,0,0.0,0.04,-0.04
+Maharajan,5,0,0.0,0.04,-0.04
+Azhirock,5,0,0.0,0.04,-0.04
+Ludovico Einaudi,5,0,0.0,0.04,-0.04
+Billo's,5,0,0.0,0.04,-0.04
+Frankie Avalon,5,0,0.0,0.04,-0.04
+Napalm Death,19,0,0.0,0.04,-0.04
+Mortician,9,0,0.0,0.04,-0.04
+Sagopa Kajmer,5,0,0.0,0.04,-0.04
+Cidade Verde Sounds,5,0,0.0,0.04,-0.04
+Confess,6,0,0.0,0.04,-0.04
+Seiko Matsuda,17,0,0.0,0.04,-0.04
+Scooter,19,0,0.0,0.04,-0.04
+Stephen Lynch,5,0,0.0,0.04,-0.04
+Sujatha,18,0,0.0,0.04,-0.04
+Smyang Piano,7,0,0.0,0.04,-0.04
+Stephan Moccio,5,0,0.0,0.04,-0.04
+Dan Gibson's Solitudes,26,0,0.0,0.04,-0.04
+Raimu,5,0,0.0,0.04,-0.04
+Pal Joey,6,0,0.0,0.04,-0.04
+Sync 3;Ericka Nascimento,5,0,0.0,0.04,-0.04
+The Baseballs,5,0,0.0,0.04,-0.04
+Paul Kalkbrenner,11,0,0.0,0.04,-0.04
+The Chemical Brothers,17,0,0.0,0.04,-0.04
+Broilers,5,0,0.0,0.04,-0.04
+Jacky Cheung,5,0,0.0,0.04,-0.04
+Jackie Mittoo,8,0,0.0,0.04,-0.04
+Jay Chou,14,0,0.0,0.04,-0.04
+Yasuharu Takanashi,7,0,0.0,0.04,-0.04
+"Группа ""Загадка""",14,0,0.0,0.04,-0.04
+Joep Beving,6,0,0.0,0.04,-0.04
+SHIKI THEATRE COMPANY,5,0,0.0,0.04,-0.04
+Koo Koo Kanga Roo,18,0,0.0,0.04,-0.04
+Sergei Lemeshev,13,0,0.0,0.04,-0.04
+ChuChu TV,5,0,0.0,0.05,-0.05
+Nogizaka46,21,0,0.0,0.05,-0.05
+Hank Williams,26,0,0.0,0.05,-0.05
+Enigma,9,0,0.0,0.05,-0.05
+Teenage Bottlerocket,6,0,0.0,0.05,-0.05
+Paul Johnson,11,0,0.0,0.05,-0.05
+Marshmello,5,0,0.0,0.05,-0.05
+Lulu Santos,6,0,0.0,0.05,-0.05
+Höhner,6,0,0.0,0.05,-0.05
+Avslappning Sound,6,0,0.0,0.05,-0.05
+Instrumental Worship Project from I’m In Records,5,0,0.0,0.05,-0.05
+Michelle,6,0,0.0,0.05,-0.05
+Beyond,5,0,0.0,0.05,-0.05
+Mr. Fingers,9,0,0.0,0.05,-0.05
+VNV Nation,5,0,0.0,0.05,-0.05
+Cri-Cri,9,0,0.0,0.05,-0.05
+Armin van Buuren,7,0,0.0,0.05,-0.05
+White Noise for Babies,7,0,0.0,0.05,-0.05
+Phil Wickham,8,0,0.0,0.05,-0.05
+Planetshakers,11,0,0.0,0.05,-0.05
+Ray Price,20,0,0.0,0.05,-0.05
+Screeching Weasel,5,0,0.0,0.05,-0.05
+Ceg,5,0,0.0,0.05,-0.05
+Silent Knights,7,0,0.0,0.05,-0.05
+Asspera,10,0,0.0,0.05,-0.05
+Pink Guy,5,0,0.0,0.06,-0.06
+Fäaschtbänkler,6,0,0.0,0.06,-0.06
+Germaine Franco,16,0,0.0,0.06,-0.06
+Gerson Rufino,10,0,0.0,0.06,-0.06
+Los Solitarios,5,0,0.0,0.06,-0.06
+Imelda May,6,0,0.0,0.06,-0.06
+Mandragora,8,0,0.0,0.06,-0.06
+Kacey Musgraves;Lana Del Rey,5,0,0.0,0.06,-0.06
+Hillsong Young & Free,10,0,0.0,0.06,-0.06
+Mickie Krause,8,0,0.0,0.06,-0.06
+Ava Max,5,1,0.2,1.06,-0.06
+Krewella,5,0,0.0,0.06,-0.06
+Die Draufgänger,5,0,0.0,0.06,-0.06
+Beenie Man,5,0,0.0,0.06,-0.06
+Divididos,10,0,0.0,0.06,-0.06
+Eason Chan,13,0,0.0,0.06,-0.06
+Popcaan,6,0,0.0,0.06,-0.06
+Rolf Zuckowski,9,0,0.0,0.06,-0.06
+Kina Grannis,5,0,0.0,0.06,-0.06
+Super Simple Songs,11,0,0.0,0.06,-0.06
+Los Caligaris,10,0,0.0,0.07,-0.07
+Trazendo a Arca,9,0,0.0,0.07,-0.07
+Mini Pop Kids,20,0,0.0,0.07,-0.07
+Masked Intruder,5,0,0.0,0.07,-0.07
+Guaco,6,0,0.0,0.07,-0.07
+The Blaze,5,0,0.0,0.07,-0.07
+Peter Cat Recording Co.,5,0,0.0,0.07,-0.07
+Vince Guaraldi Trio,7,0,0.0,0.07,-0.07
+Los Cafres,6,0,0.0,0.07,-0.07
+Rygin King,6,0,0.0,0.07,-0.07
+Omah Lay;Justin Bieber,5,0,0.0,0.07,-0.07
+Brenda Lee,9,0,0.0,0.07,-0.07
+Air,6,0,0.0,0.07,-0.07
+Aphex Twin,6,0,0.0,0.07,-0.07
+Los Amigos Invisibles,9,0,0.0,0.08,-0.08
+Jubiläumscast Wien 2012,9,0,0.0,0.08,-0.08
+Víctor Manuelle,7,0,0.0,0.08,-0.08
+Lamb of God,14,0,0.0,0.08,-0.08
+Eddie Vedder,7,0,0.0,0.08,-0.08
+Hugh Masekela,6,0,0.0,0.08,-0.08
+Håkan Hellström,22,0,0.0,0.08,-0.08
+Mavado,7,0,0.0,0.08,-0.08
+Mike Laure,9,0,0.0,0.08,-0.08
+Glee Cast,27,0,0.0,0.09,-0.09
+Pinkfong,8,0,0.0,0.09,-0.09
+Jorge Drexler,8,0,0.0,0.09,-0.09
+Omah Lay,5,0,0.0,0.09,-0.09
+Samuel Kim,8,0,0.0,0.09,-0.09
+The Lemonheads,6,0,0.0,0.09,-0.09
+Grupo Niche,8,0,0.0,0.09,-0.09
+BOØWY,11,0,0.0,0.09,-0.09
+Maneva,9,0,0.0,0.09,-0.09
+Jan Blomqvist,5,0,0.0,0.09,-0.09
+Lasse Stefanz,9,0,0.0,0.09,-0.09
+Alka Yagnik;Udit Narayan,5,0,0.0,0.09,-0.09
+Kato,13,0,0.0,0.1,-0.1
+Hans Zimmer,6,0,0.0,0.1,-0.1
+Plastilina Mosh,13,0,0.0,0.1,-0.1
+Inner City,17,0,0.0,0.1,-0.1
+The Strokes,5,0,0.0,0.1,-0.1
+Matanza,5,0,0.0,0.1,-0.1
+Kemuel,11,0,0.0,0.1,-0.1
+Eddie Santiago,10,0,0.0,0.1,-0.1
+Skindred,5,0,0.0,0.1,-0.1
+The Beatles,24,2,0.0833,2.1,-0.1
+Area 11,5,0,0.0,0.1,-0.1
+Elvis Costello & The Attractions,5,0,0.0,0.1,-0.1
+Hiroyuki Sawano,8,0,0.0,0.11,-0.11
+Hillsong Worship,17,0,0.0,0.11,-0.11
+Novo Som,8,0,0.0,0.11,-0.11
+Felix Da Housecat,7,0,0.0,0.11,-0.11
+Chronic Law,11,0,0.0,0.11,-0.11
+my little airport,28,0,0.0,0.11,-0.11
+Anuradha Paudwal;Kumar Sanu,5,0,0.0,0.11,-0.11
+Lorne Balfe,18,0,0.0,0.11,-0.11
+Boyce Avenue,6,0,0.0,0.11,-0.11
+My Hair is Bad,5,0,0.0,0.12,-0.12
+Ben Platt,5,0,0.0,0.12,-0.12
+Brock Ansiolitiko,6,0,0.0,0.12,-0.12
+Brings,11,0,0.0,0.12,-0.12
+Criolo,13,0,0.0,0.12,-0.12
+Shannon & The Clams,6,0,0.0,0.12,-0.12
+Tears For Fears,5,0,0.0,0.13,-0.13
+Miranda!,7,0,0.0,0.13,-0.13
+Joe Vasconcellos,5,0,0.0,0.13,-0.13
+Kevin Bloody Wilson,7,0,0.0,0.13,-0.13
+Ten City,9,0,0.0,0.13,-0.13
+Creep Hyp,6,0,0.0,0.14,-0.14
+Mushroomhead,5,0,0.0,0.14,-0.14
+Kidz Bop Kids,13,0,0.0,0.14,-0.14
+Modern Talking,5,0,0.0,0.15,-0.15
+Miguel Bosé,5,0,0.0,0.15,-0.15
+George Jones,51,0,0.0,0.15,-0.15
+Tubeway Army,5,0,0.0,0.15,-0.15
+Frank Turner,6,0,0.0,0.15,-0.15
+Andreas Gabalier,12,0,0.0,0.16,-0.16
+Peggy Lee,10,0,0.0,0.16,-0.16
+Cyclo,5,0,0.0,0.16,-0.16
+Pritam;Arijit Singh,6,0,0.0,0.16,-0.16
+Randy Newman,10,0,0.0,0.16,-0.16
+CoComelon,23,0,0.0,0.16,-0.16
+Mägo de Oz,8,0,0.0,0.16,-0.16
+Hoodoo Gurus,6,0,0.0,0.17,-0.17
+Flört,5,0,0.0,0.17,-0.17
+Zachary Knowles,5,0,0.0,0.17,-0.17
+Cristian,5,0,0.0,0.17,-0.17
+Sarah Connor,5,0,0.0,0.18,-0.18
+Madeline The Person,5,0,0.0,0.18,-0.18
+MC Hariel,5,0,0.0,0.18,-0.18
+Sleeping At Last,11,0,0.0,0.19,-0.19
+サザンオールスターズ,6,0,0.0,0.19,-0.19
+Fiji Blue,5,0,0.0,0.19,-0.19
+Five Finger Death Punch,8,0,0.0,0.19,-0.19
+Jamie Cullum,5,0,0.0,0.2,-0.2
+a-ha,6,0,0.0,0.2,-0.2
+Ice Nine Kills,5,0,0.0,0.2,-0.2
+Joan Sebastian,8,0,0.0,0.2,-0.2
+Dean Martin,17,0,0.0,0.2,-0.2
+Fujii Kaze,5,0,0.0,0.21,-0.21
+Andrew Gold,5,0,0.0,0.21,-0.21
+CPM 22,8,0,0.0,0.21,-0.21
+Eikichi Yazawa,19,0,0.0,0.21,-0.21
+keshi,5,0,0.0,0.21,-0.21
+Psychostick,5,0,0.0,0.21,-0.21
+Banda Cuisillos,5,0,0.0,0.21,-0.21
+Nusrat Fateh Ali Khan,7,0,0.0,0.22,-0.22
+Nine Inch Nails,5,0,0.0,0.22,-0.22
+JPEGMAFIA,7,0,0.0,0.22,-0.22
+FKA twigs,8,0,0.0,0.23,-0.23
+Pritam;KK,5,0,0.0,0.23,-0.23
+Breaking Benjamin,5,0,0.0,0.23,-0.23
+Panteon Rococo,9,0,0.0,0.24,-0.24
+Deep Purple,7,0,0.0,0.24,-0.24
+I Prevail,8,0,0.0,0.24,-0.24
+Mr.Children,9,0,0.0,0.24,-0.24
+Attaque 77,7,0,0.0,0.24,-0.24
+Los Fabulosos Cadillacs,11,0,0.0,0.24,-0.24
+Elvis Presley,23,0,0.0,0.25,-0.25
+Official HIGE DANdism,10,0,0.0,0.25,-0.25
+Grateful Dead,5,0,0.0,0.26,-0.26
+Anson Seabra,6,0,0.0,0.26,-0.26
+Ingrid Andress,5,0,0.0,0.26,-0.26
+Kacey Musgraves,5,0,0.0,0.26,-0.26
+Nat King Cole,24,0,0.0,0.27,-0.27
+Catupecu Machu,5,0,0.0,0.28,-0.28
+Vybz Kartel,27,0,0.0,0.28,-0.28
+Feid,5,0,0.0,0.29,-0.29
+Architects,7,0,0.0,0.3,-0.3
+Weißes Rauschen HD,8,0,0.0,0.3,-0.3
+O Rappa,7,0,0.0,0.3,-0.3
+Seether,5,0,0.0,0.3,-0.3
+Granular,7,0,0.0,0.31,-0.31
+PXNDX,8,0,0.0,0.31,-0.31
+Tiësto;Charli XCX,5,0,0.0,0.32,-0.32
+Charly García,6,0,0.0,0.33,-0.33
+Fiersa Besari,5,0,0.0,0.33,-0.33
+Spandau Ballet,5,0,0.0,0.33,-0.33
+Soda Stereo,7,0,0.0,0.35,-0.35
+For Revenge,7,0,0.0,0.35,-0.35
+Boney M.,6,0,0.0,0.36,-0.36
+RADWIMPS,8,0,0.0,0.36,-0.36
+Danna Paola,5,0,0.0,0.36,-0.36
+Annie Lennox,5,0,0.0,0.38,-0.38
+Tiësto,5,0,0.0,0.38,-0.38
+Thirty Seconds To Mars,6,0,0.0,0.39,-0.39
+Live,5,0,0.0,0.39,-0.39
+Stevie Wonder,14,0,0.0,0.4,-0.4
+Rob Zombie,10,0,0.0,0.42,-0.42
+Bailey Zimmerman,6,0,0.0,0.42,-0.42
+Norah Jones,17,0,0.0,0.42,-0.42
+Last Child,6,0,0.0,0.44,-0.44
+Portishead,8,0,0.0,0.44,-0.44
+Babasónicos,7,0,0.0,0.44,-0.44
+Justin Bieber,8,1,0.125,1.44,-0.44
+Devin Dawson,6,0,0.0,0.44,-0.44
+Skillet,5,0,0.0,0.45,-0.45
+The Changcuters,5,0,0.0,0.47,-0.47
+Michael Ray,5,0,0.0,0.48,-0.48
+Lianne La Havas,5,0,0.0,0.48,-0.48
+Steve Miller Band,5,0,0.0,0.49,-0.49
+Omar Apollo,6,0,0.0,0.5,-0.5
+Shinedown,10,0,0.0,0.51,-0.51
+Jubin Nautiyal,6,0,0.0,0.52,-0.52
+KAROL G,7,0,0.0,0.54,-0.54
+Gabby Barrett,7,0,0.0,0.55,-0.55
+Marilyn Manson,6,0,0.0,0.57,-0.57
+Royal Blood,5,0,0.0,0.58,-0.58
+Arijit Singh,7,0,0.0,0.59,-0.59
+Chris Tomlin,17,0,0.0,0.59,-0.59
+J Balvin,10,0,0.0,0.61,-0.61
+The Cramps,6,0,0.0,0.65,-0.65
+Kodak Black,5,0,0.0,0.65,-0.65
+OneRepublic,24,2,0.0833,2.67,-0.67
+Alessia Cara,5,0,0.0,0.69,-0.69
+Lizzo,5,0,0.0,0.69,-0.69
+Ella Fitzgerald,27,0,0.0,0.72,-0.72
+Billy Joel,8,0,0.0,0.73,-0.73
+Slank,8,0,0.0,0.73,-0.73
+Kailash Kher,8,0,0.0,0.74,-0.74
+The Beach Boys,19,0,0.0,0.78,-0.78
+Nathan Dawe;Ella Henderson,8,0,0.0,0.79,-0.79
+Ritviz,5,0,0.0,0.84,-0.84
+Titãs,6,0,0.0,0.84,-0.84
+Lil Peep,8,0,0.0,0.9,-0.9
+The Score,6,0,0.0,0.91,-0.91
+Lana Del Rey,5,0,0.0,0.92,-0.92
+The Jackson 5,16,0,0.0,0.94,-0.94
+salem ilese,6,0,0.0,0.99,-0.99
+Prateek Kuhad,14,0,0.0,1.04,-1.04
+Ghost,5,0,0.0,1.1,-1.1
+The Chainsmokers,5,0,0.0,1.13,-1.13
+Patricio Rey y sus Redonditos de Ricota,9,0,0.0,1.3,-1.3
+Pitty,9,0,0.0,1.55,-1.55
+Katy Perry,7,0,0.0,1.57,-1.57
+Lady Gaga,6,0,0.0,1.65,-1.65
+David Guetta;Becky Hill;Ella Henderson,6,0,0.0,1.73,-1.73
+Los Prisioneros,13,0,0.0,1.79,-1.79
+Charlie Brown Jr.,26,0,0.0,2.5,-2.5

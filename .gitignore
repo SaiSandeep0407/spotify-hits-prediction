@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# App / local
+.env
+*.env
+
+# Raw and cleaned data (see README.md to download it again)
+data/*
+!data/.gitkeep
+
+# Local run logs and scratch parquet in reports
+reports/*.parquet
+reports/*.txt
+reports/*.log

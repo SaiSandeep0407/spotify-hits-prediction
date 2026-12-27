@@ -1,0 +1,35 @@
+{
+  "rows": 89740,
+  "artists": 31437,
+  "genres": 113,
+  "target": "hit",
+  "target_rule": "popularity >= 70",
+  "hit_rate_overall": 0.0348,
+  "hits": 3127,
+  "split": "stratified random 80/20",
+  "train_rows": 71792,
+  "test_rows": 17948,
+  "train_hit_rate": 0.0349,
+  "test_hit_rate": 0.0348,
+  "n_features": 16,
+  "num_features": [
+    "duration_min",
+    "explicit",
+    "is_collab",
+    "danceability",
+    "energy",
+    "key",
+    "loudness",
+    "mode",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "time_signature"
+  ],
+  "cat_features": [
+    "track_genre"
+  ]
+}

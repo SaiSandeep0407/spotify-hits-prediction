@@ -1,0 +1,17 @@
+feature,mean_abs
+track_genre,2.062
+instrumentalness,0.3628
+acousticness,0.15766
+energy,0.15296
+duration_min,0.15052
+loudness,0.10575
+liveness,0.08984
+explicit,0.08792
+tempo,0.06616
+danceability,0.06373
+is_collab,0.06078
+valence,0.06039
+speechiness,0.03873
+key,0.02461
+time_signature,0.00959
+mode,0.00289

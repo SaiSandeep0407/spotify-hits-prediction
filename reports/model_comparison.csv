@@ -1,0 +1,7 @@
+model,cv_log_loss,test_roc_auc,test_roc_auc_lo,test_roc_auc_hi,test_pr_auc,test_brier,test_log_loss
+Base rate (one number for every track),,0.5,,,0.0348,0.0336,0.1511
+Hist Gradient Boosting,0.1088,0.8938,0.8848,0.9021,0.2519,0.0291,0.1095
+Logistic Regression,0.1096,0.894,0.8854,0.9031,0.228,0.0295,0.1098
+Random Forest,0.1147,0.8873,0.8745,0.8991,0.2777,0.029,0.1136
+Extra Trees,0.1158,0.8831,0.8702,0.895,0.2507,0.0294,0.1154
+Decision Tree,0.1541,0.6836,0.6614,0.7058,0.1565,0.0315,0.1644

@@ -1,0 +1,368 @@
+{
+  "hit_rate_overall": 0.0348,
+  "genres_with_zero_hits": 34,
+  "genre_table_head": [
+    {
+      "track_genre": "latino",
+      "tracks": 398,
+      "hits": 140,
+      "hit_rate": 0.3518,
+      "median_popularity": 46.0
+    },
+    {
+      "track_genre": "pop",
+      "tracks": 596,
+      "hits": 160,
+      "hit_rate": 0.2685,
+      "median_popularity": 66.0
+    },
+    {
+      "track_genre": "dance",
+      "tracks": 948,
+      "hits": 243,
+      "hit_rate": 0.2563,
+      "median_popularity": 1.0
+    },
+    {
+      "track_genre": "indie",
+      "tracks": 439,
+      "hits": 108,
+      "hit_rate": 0.246,
+      "median_popularity": 47.0
+    },
+    {
+      "track_genre": "k-pop",
+      "tracks": 916,
+      "hits": 213,
+      "hit_rate": 0.2325,
+      "median_popularity": 61.0
+    },
+    {
+      "track_genre": "electro",
+      "tracks": 596,
+      "hits": 130,
+      "hit_rate": 0.2181,
+      "median_popularity": 43.5
+    },
+    {
+      "track_genre": "metal",
+      "tracks": 232,
+      "hits": 48,
+      "hit_rate": 0.2069,
+      "median_popularity": 63.0
+    },
+    {
+      "track_genre": "rock",
+      "tracks": 344,
+      "hits": 69,
+      "hit_rate": 0.2006,
+      "median_popularity": 0.0
+    },
+    {
+      "track_genre": "house",
+      "tracks": 210,
+      "hits": 37,
+      "hit_rate": 0.1762,
+      "median_popularity": 21.5
+    },
+    {
+      "track_genre": "alt-rock",
+      "tracks": 999,
+      "hits": 165,
+      "hit_rate": 0.1652,
+      "median_popularity": 45.0
+    }
+  ],
+  "genre_table_tail": [
+    {
+      "track_genre": "black-metal",
+      "tracks": 996,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 19.0
+    },
+    {
+      "track_genre": "bluegrass",
+      "tracks": 998,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 24.0
+    },
+    {
+      "track_genre": "breakbeat",
+      "tracks": 997,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 14.0
+    },
+    {
+      "track_genre": "death-metal",
+      "tracks": 901,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 25.0
+    },
+    {
+      "track_genre": "detroit-techno",
+      "tracks": 956,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 8.0
+    },
+    {
+      "track_genre": "drum-and-bass",
+      "tracks": 955,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 19.0
+    },
+    {
+      "track_genre": "dubstep",
+      "tracks": 268,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 40.0
+    },
+    {
+      "track_genre": "iranian",
+      "tracks": 988,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 0.0
+    },
+    {
+      "track_genre": "heavy-metal",
+      "tracks": 997,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 23.0
+    },
+    {
+      "track_genre": "honky-tonk",
+      "tracks": 981,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "median_popularity": 13.0
+    }
+  ],
+  "audio_profile": {
+    "danceability": {
+      "hit_mean": 0.622,
+      "nonhit_mean": 0.56
+    },
+    "energy": {
+      "hit_mean": 0.664,
+      "nonhit_mean": 0.633
+    },
+    "valence": {
+      "hit_mean": 0.512,
+      "nonhit_mean": 0.468
+    },
+    "loudness": {
+      "hit_mean": -6.732,
+      "nonhit_mean": -8.563
+    },
+    "acousticness": {
+      "hit_mean": 0.23,
+      "nonhit_mean": 0.332
+    },
+    "instrumentalness": {
+      "hit_mean": 0.034,
+      "nonhit_mean": 0.178
+    }
+  },
+  "top_correlations": [
+    {
+      "feature": "instrumentalness",
+      "corr": -0.0817
+    },
+    {
+      "feature": "danceability",
+      "corr": 0.0645
+    },
+    {
+      "feature": "loudness",
+      "corr": 0.0643
+    },
+    {
+      "feature": "explicit",
+      "corr": 0.063
+    },
+    {
+      "feature": "acousticness",
+      "corr": -0.0554
+    },
+    {
+      "feature": "liveness",
+      "corr": -0.042
+    },
+    {
+      "feature": "valence",
+      "corr": 0.0304
+    },
+    {
+      "feature": "energy",
+      "corr": 0.0219
+    },
+    {
+      "feature": "duration_min",
+      "corr": -0.0197
+    },
+    {
+      "feature": "time_signature",
+      "corr": 0.0186
+    },
+    {
+      "feature": "speechiness",
+      "corr": -0.0119
+    },
+    {
+      "feature": "mode",
+      "corr": -0.0107
+    },
+    {
+      "feature": "is_collab",
+      "corr": 0.0094
+    },
+    {
+      "feature": "tempo",
+      "corr": -0.0087
+    },
+    {
+      "feature": "key",
+      "corr": 0.0028
+    }
+  ],
+  "zero_variance_features": [],
+  "explicit": {
+    "0": {
+      "hit_rate": 0.0313,
+      "tracks": 82036
+    },
+    "1": {
+      "hit_rate": 0.0726,
+      "tracks": 7704
+    }
+  },
+  "collab": {
+    "0": {
+      "hit_rate": 0.0338,
+      "tracks": 67154
+    },
+    "1": {
+      "hit_rate": 0.0378,
+      "tracks": 22586
+    }
+  },
+  "duration_bins": {
+    "<=2m": {
+      "hit_rate": 0.0088,
+      "tracks": 5557
+    },
+    "2-3m": {
+      "hit_rate": 0.0332,
+      "tracks": 20518
+    },
+    "3-4m": {
+      "hit_rate": 0.0482,
+      "tracks": 32175
+    },
+    "4-5m": {
+      "hit_rate": 0.0346,
+      "tracks": 17924
+    },
+    ">5m": {
+      "hit_rate": 0.0165,
+      "tracks": 13566
+    }
+  },
+  "artists_with_5plus_hits": 109,
+  "top_artists": [
+    {
+      "artists": "BTS",
+      "tracks": 143,
+      "hits": 52,
+      "hit_rate": 0.3636,
+      "median_popularity": 67.0
+    },
+    {
+      "artists": "Billie Eilish",
+      "tracks": 49,
+      "hits": 27,
+      "hit_rate": 0.551,
+      "median_popularity": 73.0
+    },
+    {
+      "artists": "Bad Bunny",
+      "tracks": 22,
+      "hits": 22,
+      "hit_rate": 1.0,
+      "median_popularity": 84.0
+    },
+    {
+      "artists": "Arctic Monkeys",
+      "tracks": 110,
+      "hits": 20,
+      "hit_rate": 0.1818,
+      "median_popularity": 59.5
+    },
+    {
+      "artists": "BLACKPINK",
+      "tracks": 40,
+      "hits": 20,
+      "hit_rate": 0.5,
+      "median_popularity": 69.0
+    },
+    {
+      "artists": "XXXTENTACION",
+      "tracks": 67,
+      "hits": 20,
+      "hit_rate": 0.2985,
+      "median_popularity": 63.0
+    },
+    {
+      "artists": "Adele",
+      "tracks": 49,
+      "hits": 19,
+      "hit_rate": 0.3878,
+      "median_popularity": 66.0
+    },
+    {
+      "artists": "Stray Kids",
+      "tracks": 22,
+      "hits": 19,
+      "hit_rate": 0.8636,
+      "median_popularity": 73.5
+    },
+    {
+      "artists": "The Neighbourhood",
+      "tracks": 25,
+      "hits": 18,
+      "hit_rate": 0.72,
+      "median_popularity": 71.0
+    },
+    {
+      "artists": "OneRepublic",
+      "tracks": 124,
+      "hits": 16,
+      "hit_rate": 0.129,
+      "median_popularity": 48.0
+    }
+  ],
+  "common_genres": [
+    "acoustic",
+    "alt-rock",
+    "afrobeat",
+    "ambient",
+    "tango",
+    "cantopop",
+    "bluegrass",
+    "forro",
+    "study",
+    "chicago-house",
+    "disney",
+    "heavy-metal"
+  ],
+  "rows_train": 71792,
+  "rows_test": 17948
+}
